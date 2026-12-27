@@ -1,7 +1,7 @@
 {
-  "setupCompleted": false,
+  "setupCompleted": true,
   "nextIds": {
-    "users": 1,
+    "users": 2,
     "departments": 7,
     "doctors": 7,
     "patients": 9,
@@ -13,7 +13,19 @@
     "labTests": 7,
     "labReports": 6
   },
-  "users": [],
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Hospital Administrator",
+      "email": "admin@medicare.local",
+      "passwordHash": "5fbaa815b448a237e53d7291f20a6336:8c931f6b8c2bc7e3e8a2da7bb79a45cecbf3fa820e5cfd79f653488940ea27555a7962e30b9166412fa0501032bb1e16d42948ddcecb6c6761571aead42844c2",
+      "role": "admin",
+      "phone": "+1 (555) 200-0100",
+      "doctorId": null,
+      "isActive": true,
+      "createdAt": "2026-12-27T10:01:34.292Z"
+    }
+  ],
   "departments": [
     {
       "id": 1,
