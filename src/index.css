@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-hospital-50: #eff6ff;
+  --color-hospital-100: #dbeafe;
+  --color-hospital-500: #2563eb;
+  --color-hospital-600: #1d4ed8;
+  --color-hospital-700: #1e40af;
+  --color-hospital-900: #0f2557;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f7fa;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-invoice-area,
+  .print-invoice-area * {
+    visibility: visible;
+  }
+  .print-invoice-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 24px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
