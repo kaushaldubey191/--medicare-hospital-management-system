@@ -100,3 +100,36 @@ The main objective of MediCare is to simplify hospital administration by providi
 ## 📄 License
 
 This project is developed for educational and academic purposes.
+
+## 📸 Project Screenshots
+
+### Login Page
+![Login Page](Login%20Page.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Patient Management
+![Patient Management](Patient%20Management.png)
+
+### Doctor Management
+![Doctor Management](Doctor%20Management.png)
+
+### Appointments
+![Appointments](Appointments.png)
+
+### Departments
+![Departments](Departments.png)
+
+### Billing
+![Billing](Billing.png)
+
+### Pharmacy
+![Pharmacy](Pharmacy.png)
+
+### Laboratory
+![Laboratory](Laboratory.png)
+
+### Reports
+![Reports](Reports.png)
+
